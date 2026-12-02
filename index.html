@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vavix Block: privacy-focused content blocker for Chrome</title>
+<meta name="description" content="Blocks ads, trackers and cookie banners, and removes ad-blocker detection walls. No data collection. All filtering happens on your device.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F2F1EE" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#0C0C0D" media="(prefers-color-scheme:dark)">
+<meta property="og:title" content="Vavix Block: privacy-focused content blocker for Chrome">
+<meta property="og:description" content="Blocks ads, trackers and cookie banners, and removes ad-blocker detection walls. No data collection. All filtering happens on your device.">
+<meta property="og:url" content="https://vavix.soonx.net">
+<meta property="og:image" content="https://vavix.soonx.net/img/logo.png">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Inter:wght@400;500;600;700&family=Geist+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>(function(){try{var t=localStorage.getItem("vavix-theme");if(t==="light"||t==="dark"){document.documentElement.setAttribute("data-theme",t);}}catch(e){}})();</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="nav-inner">
+    <a class="brand" href="/" aria-label="Vavix Block home"><img src="img/logo.png" alt="" width="22" height="22"><span>Vavix&nbsp;Block</span></a>
+    <nav class="nav-links" aria-label="Site">
+      <a href="/"><span>Home</span></a>
+      <a href="privacy.html"><span>Privacy</span></a>
+    </nav>
+    <div class="nav-actions">
+      <a class="icon-cell" href="https://github.com/ahmetziyac/vavix-block" aria-label="Vavix Block on GitHub"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></svg></a>
+      <button type="button" class="icon-cell" id="themeBtn" aria-label="Switch to dark theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </button>
+      <!-- Add the Chrome Web Store link here after publishing -->
+      <a class="cta-cell" href="https://github.com/ahmetziyac/vavix-block">Add to Chrome</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- hero -->
+  <section class="hero wrap">
+    <p class="wordmark rise rise-1" aria-hidden="true">VAVIX&nbsp;BLOCK</p>
+    <h1 class="rise rise-2">Browse without the clutter.</h1>
+    <p class="lead rise rise-3">Vavix Block removes ads, trackers, cookie banners and &ldquo;disable your ad blocker&rdquo; walls. Everything runs on your device, and nothing is collected.</p>
+    <div class="cta-row rise rise-3">
+      <!-- Add the Chrome Web Store link here after publishing -->
+      <a class="btn" href="https://github.com/ahmetziyac/vavix-block">View on GitHub</a>
+      <a class="btn btn-outline" href="privacy.html">Read the privacy policy</a>
+    </div>
+    <div class="hero-meta rise rise-4">
+      <span class="hud">Chrome</span>
+      <span class="hud">GPL-3.0</span>
+      <span class="hud">No data collection</span>
+    </div>
+  </section>
+
+  <!-- 01 / live demo -->
+  <section class="section" id="demo-section">
+    <div class="frame">
+      <span class="tick tick-tl" aria-hidden="true"></span>
+      <span class="tick tick-tr" aria-hidden="true"></span>
+      <div class="eyebrow">
+        <div class="eyebrow-inner">
+          <p class="hud hud-muted"><span class="num">01</span><span class="sep" aria-hidden="true">/</span>Live demo</p>
+          <p class="hud hint">Flip the switch</p>
+        </div>
+      </div>
+      <div class="section-body demo-wrap">
+        <div class="demo rise" id="demo" role="group" aria-label="Interactive demo of Vavix Block on a sample page">
+          <span class="demo-label hud" aria-hidden="true">Sample page</span>
+          <div class="demo-chrome" aria-hidden="true">
+            <span class="dots"><i></i><i></i><i></i></span>
+            <span class="url">weeknightramen.co/15-minute-shoyu</span>
+          </div>
+
+          <div class="ext-popup">
+            <div class="ext-head"><img src="img/logo.png" alt="" width="18" height="18">Vavix Block</div>
+            <p class="ext-note" id="extNote" aria-live="polite">Ads are getting through. <strong>Flip the switch</strong> to block them.</p>
+            <div class="ext-row">
+              <span class="sw-state" id="swState">Off</span>
+              <button class="switch" id="vbSwitch" role="switch" aria-checked="false" aria-label="Block ads on this page">
+                <span class="track"><span class="knob"></span></span>
+              </button>
+            </div>
+          </div>
+
+          <div class="demo-page" aria-hidden="true">
+            <div class="ad-slot ad-banner" data-ad>
+              <div class="ad-inner">
+                <span class="ad-tag">Ad</span>
+                <div class="block-mark"><b>Blocked</b></div>
+                MEGA SUMMER DEAL — VPN PRO 90% OFF — CLICK NOW!!
+              </div>
+            </div>
+
+            <h3 class="article-title">15-minute shoyu ramen, weeknight edition</h3>
+            <p class="byline">Mika Tanaka &nbsp;/&nbsp; 6 min read</p>
+            <div class="photo"></div>
+            <p class="article-body">The trick to weeknight ramen is treating the broth as a suggestion, not a project. Simmer, season, taste, adjust.</p>
+            <div class="skel"></div>
+            <div class="skel w92"></div>
+            <div class="skel w97"></div>
+
+            <div class="ad-slot ad-sponsored" data-ad>
+              <div class="ad-inner">
+                <span class="ad-tag">Sponsored</span>
+                <div class="block-mark"><b>Hidden</b></div>
+                <div class="sp-thumb"></div>
+                <p class="sp-head">10 secrets airlines don't want you to know. #3 will change how you book forever.</p>
+                <span class="fake-btn">REVEAL NOW &raquo;</span>
+              </div>
+            </div>
+
+            <p class="article-body">The tare does the heavy lifting: soy, mirin, a spoon of miso, one garlic clove grated straight into the bowl.</p>
+            <div class="skel w97"></div>
+            <div class="skel w84"></div>
+            <div class="skel w60"></div>
+
+            <div class="wall-pop" data-ad>
+              <div class="block-mark" style="background:rgba(255,255,255,.35)"><b>Removed</b></div>
+              <p class="wall-title">Ad blocker detected</p>
+              Please disable your ad blocker to continue reading this article.
+              <br><span class="wall-yes">Disable Vavix Block</span>
+            </div>
+
+            <div class="cookie-pop" data-ad>
+              <div class="block-mark" style="background:rgba(255,255,255,.35)"><b>Closed</b></div>
+              <span>We value your privacy. We and our 812 partners would like to store cookies, sell your data, and pop up again tomorrow.</span>
+              <span class="cookie-yes">Accept all</span>
+              <span class="cookie-mgmt">Manage (opens 47 dialogs)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 / what it does -->
+  <section class="section" id="features">
+    <div class="frame">
+      <span class="tick tick-tl" aria-hidden="true"></span>
+      <span class="tick tick-tr" aria-hidden="true"></span>
+      <div class="eyebrow">
+        <div class="eyebrow-inner">
+          <p class="hud hud-muted"><span class="num">02</span><span class="sep" aria-hidden="true">/</span>What it does</p>
+          <p class="hud hint">Six capabilities</p>
+        </div>
+      </div>
+      <div class="section-body">
+        <h2>Six ways the web gets quieter.</h2>
+        <p class="sub">Vavix Block ships with 26,000+ blocking rules and keeps them on your device.</p>
+        <div class="feat-grid">
+          <div class="cell">
+            <div class="cell-head"><span class="num-chip">01</span><span class="cell-cat">Network</span></div>
+            <dl>
+              <dt>26,000+ network rules</dt>
+              <dd>EasyList, EasyPrivacy, uBlock Filters, the Turkish list, plus malware and URLhaus lists.</dd>
+            </dl>
+          </div>
+          <div class="cell">
+            <div class="cell-head"><span class="num-chip">02</span><span class="cell-cat">Anti-detection</span></div>
+            <dl>
+              <dt>Anti-detection layers</dt>
+              <dd>Removes &ldquo;Ad Blocker Detected&rdquo; walls in 10+ languages and redirects detection scripts to neutral resources.</dd>
+            </dl>
+          </div>
+          <div class="cell">
+            <div class="cell-head"><span class="num-chip">03</span><span class="cell-cat">Video</span></div>
+            <dl>
+              <dt>Video ad skipping</dt>
+              <dd>Skips video ads without waiting for the countdown.</dd>
+            </dl>
+          </div>
+          <div class="cell">
+            <div class="cell-head"><span class="num-chip">04</span><span class="cell-cat">Banners</span></div>
+            <dl>
+              <dt>Banners and prompts</dt>
+              <dd>Closes cookie and consent banners and push notification prompts.</dd>
+            </dl>
+          </div>
+          <div class="cell">
+            <div class="cell-head"><span class="num-chip">05</span><span class="cell-cat">Social</span></div>
+            <dl>
+              <dt>Cleaner social feeds</dt>
+              <dd>Hides sponsored posts in your feed.</dd>
+            </dl>
+          </div>
+          <div class="cell">
+            <div class="cell-head"><span class="num-chip">06</span><span class="cell-cat">Interface</span></div>
+            <dl>
+              <dt>30 languages</dt>
+              <dd>Interface available in 30 languages, with right-to-left support.</dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 / private by design -->
+  <section class="section" id="private">
+    <div class="frame">
+      <span class="tick tick-tl" aria-hidden="true"></span>
+      <span class="tick tick-tr" aria-hidden="true"></span>
+      <div class="eyebrow">
+        <div class="eyebrow-inner">
+          <p class="hud hud-muted"><span class="num">03</span><span class="sep" aria-hidden="true">/</span>Private by design</p>
+          <p class="hud hint">Zero data</p>
+        </div>
+      </div>
+      <div class="section-body private-grid">
+        <div>
+          <h2>Your browsing is none of our business.</h2>
+          <p class="callout">Vavix Block collects no data and uses no remote code.</p>
+          <div class="prose">
+            <p>All rules and scripts are bundled with the extension, and filtering happens on your device.</p>
+            <p>Want to support a site you visit often? Add it to your allowed list with one click from the popup.</p>
+            <p>The project is open source under the GNU General Public License v3.0.</p>
+          </div>
+        </div>
+        <div>
+          <ul class="perm-list">
+            <li>
+              <span class="perm">declarativeNetRequest</span>
+              <p>Applies bundled blocking and redirect rules on your device.</p>
+            </li>
+            <li>
+              <span class="perm">storage</span>
+              <p>Saves your settings locally. Nothing is synced or uploaded.</p>
+            </li>
+            <li>
+              <span class="perm">scripting</span>
+              <p>Injects scripts that hide banners, sponsored posts and anti-adblock overlays.</p>
+            </li>
+            <li>
+              <span class="perm">Host permissions</span>
+              <p>Ads can appear on any website, so the filter needs to reach every page. Page content is not read, stored or transmitted.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="foot-inner">
+    <span class="foot-brand"><img src="img/logo.png" alt="" width="20" height="20">Vavix&nbsp;Block</span>
+    <div class="foot-links">
+      <a href="https://github.com/ahmetziyac/vavix-block">GitHub</a>
+      <a href="privacy.html">Privacy policy</a>
+    </div>
+    <div class="foot-hud">
+      <span class="hud">GPL-3.0</span>
+      <span class="hud">No data collection</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  'use strict';
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---- theme toggle ---- */
+  var root = document.documentElement;
+  var themeBtn = document.getElementById('themeBtn');
+  function currentTheme(){
+    return root.getAttribute('data-theme') ||
+      (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  }
+  function syncThemeLabel(){
+    themeBtn.setAttribute('aria-label', currentTheme() === 'dark' ? 'Switch to light theme' : 'Switch to dark theme');
+  }
+  syncThemeLabel();
+  themeBtn.addEventListener('click', function(){
+    var next = currentTheme() === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try{ localStorage.setItem('vavix-theme', next); }catch(e){}
+    syncThemeLabel();
+  });
+
+  /* ---- demo toggle ---- */
+  var demo    = document.getElementById('demo');
+  var sw      = document.getElementById('vbSwitch');
+  var note    = document.getElementById('extNote');
+  var swState = document.getElementById('swState');
+  var slots   = Array.prototype.slice.call(document.querySelectorAll('[data-ad]'));
+  var TRACKERS = 12; /* hidden trackers on the sample page */
+
+  function countVisibleAds(){
+    var n = 0;
+    slots.forEach(function(s){ if (s.offsetParent !== null) n++; });
+    return n;
+  }
+  function setNoteOn(total){
+    note.innerHTML = '<strong></strong> items blocked on this page &mdash; ads, banners and trackers.';
+    animateCount(note.querySelector('strong'), total, 700);
+  }
+  function setNoteOff(){
+    note.innerHTML = 'Ads are getting through. <strong>Flip the switch</strong> to block them.';
+  }
+  function animateCount(el, to, ms){
+    if (reduce || !window.requestAnimationFrame){ el.textContent = String(to); return; }
+    var start = null;
+    function frame(t){
+      if (start === null) start = t;
+      var p = Math.min((t - start) / ms, 1);
+      el.textContent = String(Math.round((1 - Math.pow(1 - p, 3)) * to));
+      if (p < 1) window.requestAnimationFrame(frame);
+    }
+    window.requestAnimationFrame(frame);
+  }
+
+  /* Collapse/restore is pure CSS (.demo.blocked), driven by one class toggle. */
+  function setBlocked(on){
+    demo.classList.toggle('blocked', on);
+    sw.setAttribute('aria-checked', String(on));
+    swState.textContent = on ? 'On' : 'Off';
+    swState.classList.toggle('on', on);
+    if (on) setNoteOn(countVisibleAds() + TRACKERS);
+    else setNoteOff();
+  }
+
+  sw.addEventListener('click', function(){
+    setBlocked(sw.getAttribute('aria-checked') !== 'true');
+  });
+})();
+</script>
+</body>
+</html>
